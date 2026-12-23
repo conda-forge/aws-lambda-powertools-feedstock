@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: aws-lambda-powertools
-  version: "3.42.1"
+  version: "3.42.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/aws_lambda_powertools-${{ version }}.tar.gz
-  sha256: b277b47738af3da87de44de67c6ad63061f123b2d1235bf93a1afa6ac530337a
+  sha256: 2594d79e9dfc343cf993b1ae65f60bc5491790d4121a20a9bc0cba9e036cb22c
 
 build:
   number: 0
